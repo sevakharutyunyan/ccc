@@ -8,7 +8,7 @@ load_dotenv()
 
 
 llm = LLM(
-    model=os.getenv("CCC_MODEL", "openai/gpt-4o"),
+    model=os.getenv("CCC_MODEL", "gpt5.4"),
     temperature=float(os.getenv("CCC_TEMPERATURE", "0.1")),
     max_retries=int(os.getenv("CCC_MAX_RETRIES", "2")),
     timeout=float(os.getenv("CCC_TIMEOUT", "60")),
